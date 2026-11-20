@@ -81,11 +81,26 @@ Validation will use it instead of `expected.txt`. See
 kotlinc takes several seconds per file, so compiled jars are kept in each
 problem's `_build/` folder and rebuilt only when `Main.kt` changes.
 
-### IntelliJ
+### Kakoune (or any editor)
 
-Open the folder in IntelliJ IDEA. The project uses Corretto 11 as its SDK and
-attaches `kotlin-stdlib.jar` from `~/.local/cf-kotlin`, so run the install script
-first.
+Kakoune needs no project model. Open a `Main.kt`, write the solution, and run
+the Makefile from inside Kakoune:
+
+```
+:make validate CONTEST=1500 PROBLEM=A
+:make run-problem CONTEST=1500 PROBLEM=A
+```
+
+`scripts/validate.sh` prints compiler errors as `path:line:column: error:`, so
+Kakoune's `*make*` buffer can jump straight to them. This is the same loop the
+judge runs; no IDE is required. `make add-problem` does not create IntelliJ
+files unless you ask for them, so a Codeforces-only setup stays clean.
+
+### IntelliJ (optional)
+
+Open the folder in IntelliJ IDEA. The project uses a Java 11 SDK (the install
+script downloads Temurin 11) and attaches `kotlin-stdlib.jar` from
+`~/.local/cf-kotlin`, so run the install script first.
 
 Every problem is its own IntelliJ module, like a directory with its own `dune`
 file: `contests/contest_1047/A-collatz-conjecture/cf-1047-A-collatz-conjecture.iml`.
@@ -93,9 +108,10 @@ Each `Main.kt` declares the same top-level `In`, `out`, `solve` and `main`, and
 Kotlin folders don't separate names, so in one shared module they would clash.
 Separate modules keep them apart, and every problem gets full analysis.
 
-`make add-problem` creates the new module for you. After adding or deleting
-problem folders by hand, run `make ide`. The IntelliJ Run button uses your
-default JDK without the judge's options, so trust `make validate`, not a green run.
+`make add-problem` only writes modules when you pass `IDE=1`, or run `make ide`
+after adding or deleting problem folders by hand. The IntelliJ Run button uses
+your default JDK without the judge's options, so trust `make validate`, not a
+green run.
 
 ## The template
 

@@ -63,8 +63,9 @@ fun modPow(base: Int, exponent: Int): Long {
 
 fun solve() {
     val n = In.int()
-    val a = In.ints(n)
-    a.sort()
+    // Boxed sort uses Java's merge sort. IntArray.sort() is dual-pivot
+    // quicksort and can be pushed to O(n^2) by anti-quicksort tests.
+    val a = In.ints(n).sorted()
 
     var answer = 1L
 

@@ -8,6 +8,8 @@ export CF_KOTLIN
 # Memory limit in MB for running solutions, as on the problem page; validate.sh reads it too.
 MEMORY_MB ?= 256
 export MEMORY_MB
+# IntelliJ modules are opt-in: Kakoune and other editors don't need them.
+IDE ?= 0
 
 # Every problem directory: contests/contest_N/X-title
 ALL_PROBLEMS = $$(find contests -mindepth 2 -maxdepth 2 -type d | sort)
@@ -31,8 +33,9 @@ new-contest:
 	mkdir -p "$$dir"; \
 	echo "✅ Created $$dir. Next: make add-problem CONTEST=$$contest"
 
-# make add-problem CONTEST=XXXX [TITLE="Some Title"] [LETTER=C]
+# make add-problem CONTEST=XXXX [TITLE="Some Title"] [LETTER=C] [IDE=1]
 # LETTER defaults to the next unused letter; set it when you skip problems.
+# IDE=1 also regenerates the IntelliJ modules; without it no .iml files are touched.
 add-problem:
 	@if [ -z "$(CONTEST)" ]; then echo "Please provide CONTEST=XXXX"; exit 1; fi; \
 	contest_dir="contests/contest_$(CONTEST)"; \
@@ -55,7 +58,7 @@ add-problem:
 	touch "$$problem_dir/input.txt" "$$problem_dir/expected.txt"; \
 	echo "✅ Added problem $$letter: $$title"; \
 	echo "   Source: $$problem_dir/Main.kt"; \
-	scripts/ide.sh
+	if [ "$(IDE)" = 1 ]; then scripts/ide.sh; fi
 
 # make run-problem CONTEST=XXXX PROBLEM=A [INPUT=path] [MEMORY_MB=256]
 # Prints the program's output instead of comparing it. Runs with the judge's JVM options,
@@ -99,7 +102,7 @@ clean:
 help:
 	@echo "Codeforces Kotlin workflow (submission is manual: upload Main.kt)"; \
 	echo "  make new-contest [CONTEST=XXXX]"; \
-	echo "  make add-problem CONTEST=XXXX [TITLE=...] [LETTER=C]"; \
+	echo "  make add-problem CONTEST=XXXX [TITLE=...] [LETTER=C] [IDE=1]"; \
 	echo "  make ide   (regenerate IntelliJ modules, one per problem)"; \
 	echo "  make run-problem CONTEST=XXXX PROBLEM=A [INPUT=file]"; \
 	echo "  make validate CONTEST=XXXX PROBLEM=A"; \
