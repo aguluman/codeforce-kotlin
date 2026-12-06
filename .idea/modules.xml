@@ -9,6 +9,7 @@
       <module fileurl="file://$PROJECT_DIR$/contests/contest_1135/A-composite-permutation/cf-1135-A-composite-permutation.iml" filepath="$PROJECT_DIR$/contests/contest_1135/A-composite-permutation/cf-1135-A-composite-permutation.iml" />
       <module fileurl="file://$PROJECT_DIR$/contests/contest_1135/B-diverse-string/cf-1135-B-diverse-string.iml" filepath="$PROJECT_DIR$/contests/contest_1135/B-diverse-string/cf-1135-B-diverse-string.iml" />
       <module fileurl="file://$PROJECT_DIR$/contests/contest_1135/C-max-substitution/cf-1135-C-max-substitution.iml" filepath="$PROJECT_DIR$/contests/contest_1135/C-max-substitution/cf-1135-C-max-substitution.iml" />
+      <module fileurl="file://$PROJECT_DIR$/contests/contest_1135/D-reverse-partition/cf-1135-D-reverse-partition.iml" filepath="$PROJECT_DIR$/contests/contest_1135/D-reverse-partition/cf-1135-D-reverse-partition.iml" />
       <module fileurl="file://$PROJECT_DIR$/contests/contest_2276/A-perfect-sandwiches/cf-2276-A-perfect-sandwiches.iml" filepath="$PROJECT_DIR$/contests/contest_2276/A-perfect-sandwiches/cf-2276-A-perfect-sandwiches.iml" />
       <module fileurl="file://$PROJECT_DIR$/contests/contest_2276/B-replace-and-compress/cf-2276-B-replace-and-compress.iml" filepath="$PROJECT_DIR$/contests/contest_2276/B-replace-and-compress/cf-2276-B-replace-and-compress.iml" />
       <module fileurl="file://$PROJECT_DIR$/contests/contest_2276/C-subarrays/cf-2276-C-subarrays.iml" filepath="$PROJECT_DIR$/contests/contest_2276/C-subarrays/cf-2276-C-subarrays.iml" />
@@ -16,6 +17,7 @@
       <module fileurl="file://$PROJECT_DIR$/contests/contest_2276/E-good-substrings/cf-2276-E-good-substrings.iml" filepath="$PROJECT_DIR$/contests/contest_2276/E-good-substrings/cf-2276-E-good-substrings.iml" />
       <module fileurl="file://$PROJECT_DIR$/contests/contest_2276/F-permutation-coloring-game/cf-2276-F-permutation-coloring-game.iml" filepath="$PROJECT_DIR$/contests/contest_2276/F-permutation-coloring-game/cf-2276-F-permutation-coloring-game.iml" />
       <module fileurl="file://$PROJECT_DIR$/contests/contest_2276/G-elimination-of-players/cf-2276-G-elimination-of-players.iml" filepath="$PROJECT_DIR$/contests/contest_2276/G-elimination-of-players/cf-2276-G-elimination-of-players.iml" />
+      <module fileurl="file://$PROJECT_DIR$/contests/contest_2286/A-minutes-before-the-new-year/cf-2286-A-minutes-before-the-new-year.iml" filepath="$PROJECT_DIR$/contests/contest_2286/A-minutes-before-the-new-year/cf-2286-A-minutes-before-the-new-year.iml" />
     </modules>
   </component>
 </project>
