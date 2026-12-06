@@ -37,28 +37,19 @@ object In {
     }
 
     fun int(): Int = long().toInt()
-
-    fun word(): String {
-        val sb = StringBuilder()
-        var c = skipBlanks()
-        while (c > ' '.code) {
-            sb.append(c.toChar())
-            c = read()
-        }
-        return sb.toString()
-    }
-
-    fun ints(n: Int) = IntArray(n) { int() }
-    fun longs(n: Int) = LongArray(n) { long() }
 }
 
 val out = StringBuilder()
 
-fun solve() {
-    val n = In.int()
-    val a = In.ints(n)
+const val MINUTES_PER_DAY = 24 * 60
 
-    out.append(a.sumOf { it.toLong() }).append('\n')
+/** Midnight is excluded by the statement, so the result is always in 1 until MINUTES_PER_DAY. */
+fun minutesUntilMidnight(hours: Int, minutes: Int): Int = MINUTES_PER_DAY - (hours * 60 + minutes)
+
+fun solve() {
+    val hours = In.int()
+    val minutes = In.int()
+    out.append(minutesUntilMidnight(hours, minutes)).append('\n')
 }
 
 fun main() {
