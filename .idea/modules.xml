@@ -18,6 +18,13 @@
       <module fileurl="file://$PROJECT_DIR$/contests/contest_2276/F-permutation-coloring-game/cf-2276-F-permutation-coloring-game.iml" filepath="$PROJECT_DIR$/contests/contest_2276/F-permutation-coloring-game/cf-2276-F-permutation-coloring-game.iml" />
       <module fileurl="file://$PROJECT_DIR$/contests/contest_2276/G-elimination-of-players/cf-2276-G-elimination-of-players.iml" filepath="$PROJECT_DIR$/contests/contest_2276/G-elimination-of-players/cf-2276-G-elimination-of-players.iml" />
       <module fileurl="file://$PROJECT_DIR$/contests/contest_2286/A-minutes-before-the-new-year/cf-2286-A-minutes-before-the-new-year.iml" filepath="$PROJECT_DIR$/contests/contest_2286/A-minutes-before-the-new-year/cf-2286-A-minutes-before-the-new-year.iml" />
+      <module fileurl="file://$PROJECT_DIR$/contests/contest_2286/B-diverse-strings/cf-2286-B-diverse-strings.iml" filepath="$PROJECT_DIR$/contests/contest_2286/B-diverse-strings/cf-2286-B-diverse-strings.iml" />
+      <module fileurl="file://$PROJECT_DIR$/contests/contest_2286/C-array-stabilization/cf-2286-C-array-stabilization.iml" filepath="$PROJECT_DIR$/contests/contest_2286/C-array-stabilization/cf-2286-C-array-stabilization.iml" />
+      <module fileurl="file://$PROJECT_DIR$/contests/contest_2286/D-berland-poker/cf-2286-D-berland-poker.iml" filepath="$PROJECT_DIR$/contests/contest_2286/D-berland-poker/cf-2286-D-berland-poker.iml" />
+      <module fileurl="file://$PROJECT_DIR$/contests/contest_2286/E-accordion/cf-2286-E-accordion.iml" filepath="$PROJECT_DIR$/contests/contest_2286/E-accordion/cf-2286-E-accordion.iml" />
+      <module fileurl="file://$PROJECT_DIR$/contests/contest_2286/F-polycarps-new-job/cf-2286-F-polycarps-new-job.iml" filepath="$PROJECT_DIR$/contests/contest_2286/F-polycarps-new-job/cf-2286-F-polycarps-new-job.iml" />
+      <module fileurl="file://$PROJECT_DIR$/contests/contest_2286/G-cover-it/cf-2286-G-cover-it.iml" filepath="$PROJECT_DIR$/contests/contest_2286/G-cover-it/cf-2286-G-cover-it.iml" />
+      <module fileurl="file://$PROJECT_DIR$/contests/contest_2286/H-n-problems-during-k-days/cf-2286-H-n-problems-during-k-days.iml" filepath="$PROJECT_DIR$/contests/contest_2286/H-n-problems-during-k-days/cf-2286-H-n-problems-during-k-days.iml" />
     </modules>
   </component>
 </project>
