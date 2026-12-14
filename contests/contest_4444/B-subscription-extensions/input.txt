@@ -1,0 +1,9 @@
+8
+0 CHECK alice
+1 BUY alice 2
+2 BUY alice 3
+5 CHECK alice
+6 CHECK alice
+7 BUY alice 2
+8 CHECK alice
+9 CHECK bob

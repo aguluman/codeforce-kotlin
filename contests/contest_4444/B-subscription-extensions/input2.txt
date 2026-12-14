@@ -1,0 +1,9 @@
+8
+0 BUY monocarp 3
+1 BUY monocarp 5
+3 CHECK monocarp
+7 CHECK monocarp
+8 CHECK monocarp
+10 BUY monocarp 4
+13 CHECK monocarp
+14 CHECK monocarp

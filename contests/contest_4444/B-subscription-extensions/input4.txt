@@ -1,0 +1,7 @@
+6
+10 CHECK kate
+11 BUY kate 2
+12 CHECK kate
+13 CHECK kate
+14 BUY kate 2
+15 CHECK kate
