@@ -1,0 +1,11 @@
+5
+12 4
+abcabcabcabc
+5 0
+abcde
+8 4
+abacbaca
+9 3
+abcabacba
+6 4
+aabbaa

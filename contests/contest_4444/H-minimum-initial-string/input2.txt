@@ -1,0 +1,9 @@
+4
+10 4
+aaaaaaaaaa
+7 2
+abababa
+6 2
+abcabc
+7 3
+abacaba
